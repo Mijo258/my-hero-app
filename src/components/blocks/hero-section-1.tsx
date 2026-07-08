@@ -6,8 +6,9 @@ import { ArrowRight, ChevronRight, Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { AnimatedGroup } from '@/components/ui/animated-group'
 import { cn } from '@/lib/utils'
+import { Variants } from 'framer-motion'
 
-const transitionVariants = {
+const transitionVariants: { item: Variants } = { // <--- ADD `: { item: Variants }` HERE
   item: {
     hidden: {
       opacity: 0,
